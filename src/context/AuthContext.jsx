@@ -122,7 +122,7 @@ export function AuthProvider({ children }) {
     if (!isAuthorizedAdminEmail(cleanEmail)) {
       throw new Error('Password recovery is only available for authorized Super Admin accounts.');
     }
-    const redirectTo = `${window.location.origin}/admin/reset-password`;
+    const redirectTo = `${window.location.origin}${import.meta.env.BASE_URL}admin/reset-password`;
     const { error } = await supabase.auth.resetPasswordForEmail(cleanEmail, {
       redirectTo,
     });

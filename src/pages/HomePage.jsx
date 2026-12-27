@@ -30,7 +30,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="hero">
         <img
-          src="/images/hero-village.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero-village.jpg`}
           alt="Sunrise over a green village in Maharashtra"
           className="hero-bg"
         />

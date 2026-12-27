@@ -52,7 +52,7 @@ export default function SeniorAssistancePage() {
 
             <div className="split-media">
               <img
-                src="/images/senior-care.jpg"
+                src={`${import.meta.env.BASE_URL}images/senior-care.jpg`}
                 alt="Respectful senior citizen care environment"
               />
             </div>

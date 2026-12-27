@@ -40,7 +40,7 @@ export default function AboutPage() {
             </div>
             <div className="split-media">
               <img
-                src="/images/mission-service.jpg"
+                src={`${import.meta.env.BASE_URL}images/mission-service.jpg`}
                 alt="Minimalist arrangement representing honest service and transparent recordkeeping"
               />
             </div>
