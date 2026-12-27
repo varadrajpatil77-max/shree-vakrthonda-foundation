@@ -162,7 +162,7 @@ export default function HomePage() {
             </div>
             <div className="split-media">
               <img
-                src="/images/senior-care.jpg"
+                src={`${import.meta.env.BASE_URL}images/senior-care.jpg`}
                 alt="Warm tea and folded cotton shawl symbolizing dignified senior citizen care"
               />
             </div>
